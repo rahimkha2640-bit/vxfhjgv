@@ -1,0 +1,6 @@
+{
+  "name": "Chakki Manager",
+  "description": "A flour mill management system with WhatsApp integration for order notifications.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
